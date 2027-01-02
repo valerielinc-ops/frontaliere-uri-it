@@ -1,10 +1,10 @@
 {"type":"header","manifestVersion":3,"format":"jsonl","locale":"it"}
 {"type":"kind","kind":"active-job","templateVersion":"active-job@1","sourceVersion":"input@1","state":"live"}
-{"path":"cerca-lavoro-uri/addetto-a-alle-vendite-casa-casalinghi-60-manor-ag-schattdorf/","hash":"d643f75ed7bbba8f3c1cd457c3cd07a731293384dc580d12a5f965ded4c9d1c4","reuseHash":"507d4442cec40178b91315b71acd9bbc226815ee38ddf90340794a887c7f8ba4"}
+{"path":"cerca-lavoro-uri/addetto-a-alle-vendite-casa-casalinghi-60-manor-ag-schattdorf/","hash":"f400311a6699f1b0f779796cbbe2ee5c55e4678871356520b66dd7bdba867b68","reuseHash":"507d4442cec40178b91315b71acd9bbc226815ee38ddf90340794a887c7f8ba4"}
 {"path":"cerca-lavoro-uri/addetto-a-alle-vendite-con-mansioni-polivalenti-otto-s-ag-schattdorf/","hash":"f2c398b5ce45b1355abd86e783c4fec78c0a0beb894ad67c77287f423b2ff435","reuseHash":"836a44759f09ef37735a0deb96cca1488bca4fcf4bbda66a59528afeec23b8c4"}
 {"path":"cerca-lavoro-uri/addetto-a-alle-vendite-con-responsabilita-di-turno-m-f-d-60-80-fluelen-lidl-svizzera-fluelen/","hash":"2ded5cac6aef8240518f7344bdd862a71cbe7ebeeed83c35692455d593d6c0f4","reuseHash":"aff5db291fcff83e8713708e913d59df69e2bdbabbe291776484085e64dae4a3"}
 {"path":"cerca-lavoro-uri/addetto-a-alle-vendite-interinale-food-non-food-otto-s-ag-schattdorf/","hash":"52a54c25572f2f414c79dcec720f58f1186d6f74430479668675f47ccde7f3bd","reuseHash":"179a5c6f80283ad7247cfd978202c6d445ca8867302c3eced5c6d1ce97d62c51"}
-{"path":"cerca-lavoro-uri/addetto-a-alle-vendite-multimedia-cartoleria-60-manor-ag-schattdorf/","hash":"be6be0746aafa121ec4b9607c2d6b148d59319fbd25c0a8d5fca352363e532c4","reuseHash":"735b0855de5cd4434175b7d5e5bf02dab32f0eea723daa5fbbfd10352c1510af"}
+{"path":"cerca-lavoro-uri/addetto-a-alle-vendite-multimedia-cartoleria-60-manor-ag-schattdorf/","hash":"5cf3cf762aa2e3d8fe7aff261fc3d019264515ed770605dbacb4824e8a062ec2","reuseHash":"735b0855de5cd4434175b7d5e5bf02dab32f0eea723daa5fbbfd10352c1510af"}
 {"path":"cerca-lavoro-uri/agente-di-sicurezza-100-m-f-d-ruag-ag-altdorf/","hash":"a201d136b35c6931ac128eb5bb1fa4c82bdcadc255c9c048d688542395ebd218","reuseHash":"51ae0b4b9a0276f7d573fb9507d77f2e9a63db3a773e815ee9b78cdaa6c045ea"}
 {"path":"cerca-lavoro-uri/allrounder-vendita-m-w-d-20-40-lidl-svizzera-fluelen-90u1x0/","hash":"4bb08ef9a200d97099838ed230a2f63359d3bc6b7399637887e8d104105286e1","reuseHash":"79a8138e58c548b270b20465df861663ad4669acf771f1c114f875610fe30be1"}
 {"path":"cerca-lavoro-uri/anestesia-subassista-kantonsspital-uri-altdorf/","hash":"8e1d38610de76e7908ea7319c874b08546d2a6e17a33e2d8b1cc88b33ad1b6af","reuseHash":"682a6fb90542c6d5bd2ecd44acfefdf6b54a3f4aacf7ce16f8eb732239b9e9f1"}
@@ -35,7 +35,7 @@
 {"path":"cerca-lavoro-uri/cucina-responsabile-andermatt-confederazione-svizzera-andermatt/","hash":"1da080fda541add016ec3d9ad6ebba996139a840b6de849e252884b85bc114b5","reuseHash":"c7d1a1aecc1b452e267fb500d7971730e32444f917139a21a3675f300ea8e073"}
 {"path":"cerca-lavoro-uri/cuoca-cuoco-afc-100-kantonsspital-uri-altdorf/","hash":"de09d1d61f6d61c1a16b54274c166f1f3441492f2f3176de4f2bda986aea52e7","reuseHash":"26a0706645a898aebc16370db07d6fae16b152fd412b0e736b6ee3a2a77ca435"}
 {"path":"cerca-lavoro-uri/cuoca-cuoco-di-dieta-efz-o-cuoca-cuoco-efz-con-possibilita-di-evoluzione-a-cuoca-cuoco-di-dieta-80-kantonsspital-uri/","hash":"acd352db7721a48c655789ff94517765e2e271d9a13fa2f1dd19bec27c95af9b","reuseHash":"398c183646f71ff4a997798a0e9c3ec4c998b6f596151b4bc85cf554552ea8c5"}
-{"path":"cerca-lavoro-uri/deputato-a-altdorf-physio-swiss-6460-altdorf/","hash":"af5c5a511aea0fde0e98585789b833e0297e7671258f8e0d492f944e9da8b093","reuseHash":"b3d2749e3ba4bb9302ceb4cbf4abd82e8abae94a4b88d830f1b40fe7e24617a7"}
+{"path":"cerca-lavoro-uri/deputato-a-altdorf-physio-swiss-6460-altdorf/","hash":"3d04743b73cf9396c3b14413b06fcf1e272339ffeff49979d74b2d962bd3125f","reuseHash":"b3d2749e3ba4bb9302ceb4cbf4abd82e8abae94a4b88d830f1b40fe7e24617a7"}
 {"path":"cerca-lavoro-uri/detailhandelfachfrau-mann-assist-in-coop-basel-5aba7b/","hash":"f8d5357deee1f299241dff7053b6ca157c019f7badf861c8fce0280560420b0a","reuseHash":"de566400c9631236ea7ca2d6749d7486d2d01081438dcd269246d9000ad08f97"}
 {"path":"cerca-lavoro-uri/detailhandelsassistent-in-afp-coop-basel-0mts7v/","hash":"9434bf122cf9bba43fa058be686c679cebb5be3a0a34a3639e6f0e64fa29edb4","reuseHash":"65704d65efe44c038fe05476edf7a3b5e1e62a6636bbb5e5b63d2169cf3ef711"}
 {"path":"cerca-lavoro-uri/detailhandelsfachfrau-mann-cfc-gestalten-von-einkaufserlebnissen-coop-basel-34mk8n/","hash":"6ce17701774f988bdc105ef4b02919dd1bff76af1fb2fac6378e325619422be8","reuseHash":"dd68022e9e483998da656a2816b22f0924fa769373f623816a35dc87f674e6ad"}
@@ -46,7 +46,7 @@
 {"path":"cerca-lavoro-uri/esperto-a-in-cure-intensive-nds-hf-f-m-d-60-100-kantonsspital-uri-altdorf/","hash":"568b0bfad82ec8eb17911b79e7c29dea7c3bfb4d7bde0309b9cef65141f36136","reuseHash":"143a3e05037d68d56be0538424752ac89fd3075e93de896b288df23ade6ad9a2"}
 {"path":"cerca-lavoro-uri/esperto-del-commercio-al-dettaglio-mann-interdiscount-jegenstorf-cb46ff/","hash":"5bfe67aa01c534a4eceb6f50342bd048a6df7dff8c36d1da3891fe3374892e2c","reuseHash":"ac77d8d649d0485ba699c5eab3aa5be6b197d90b06455d693d5e694499f8951d"}
 {"path":"cerca-lavoro-uri/esperto-nel-diabete-consulenza-endocrinologia-60-100-m-f-d-kantonsspital-uri-altdorf/","hash":"6bb28a0a7c41b255c0448d0d6ef71f8d5c43a6cb6b71724c05ad07551bf09fe0","reuseHash":"cd9140417d93a67959928492473decedc800ce71b5e0b3b79c797afb6155aeb7"}
-{"path":"cerca-lavoro-uri/fisioterapista-physio-swiss-6460-altdorf/","hash":"f7ac6e3c4d8bb82cd1695778ca930fd8ce8428eddefae3f51551959aae42f9eb","reuseHash":"6f06a0ee6caef5f51e2d67c53454b886039da211a719bfd1281cec2a2546edfd"}
+{"path":"cerca-lavoro-uri/fisioterapista-physio-swiss-6460-altdorf/","hash":"77ab4b4f42e1ff203a3d924cf296ed3fdc273fd5260ac47cb6c1de2472a351aa","reuseHash":"6f06a0ee6caef5f51e2d67c53454b886039da211a719bfd1281cec2a2546edfd"}
 {"path":"cerca-lavoro-uri/formazione-come-assistente-di-cura-professionale-hf-w-m-d-100-kantonsspital-uri-altdorf/","hash":"173fca4b7b941ff3341a6300780d724492cb306aa20a9ae28d9ac618a78221ba","reuseHash":"3ade6f4b249e2bc098724de6473b1cae7677ef8ad0b9e06e4024905dd261e65d"}
 {"path":"cerca-lavoro-uri/fruhstucksservice-coople-ag-andermatt/","hash":"3c631920e22ca600f2d940e974a6170b1679f7a11694be0763b0607f7478c48b","reuseHash":"68e43f2438690171f410141937179b873326a6b8b4031a97291df731c9d3507e"}
 {"path":"cerca-lavoro-uri/galenica-amavita-assistente-di-farmacia-afc-altdorf-ur/","hash":"6bd59b4a4d6e10479e9f2e724e7ccb388eaf4939c28c0259c2991de076e8d1d6","reuseHash":"269a3647ba0af7724bf5d14d67d524a6cd70266648aba973bbf090dd22c9c4c5"}
@@ -149,7 +149,7 @@
 {"path":"cerca-lavoro-uri/addetto-a-alle-vendite-migrolino-altdorf/","hash":"c6011b51c13d8e34c6688694648fa0777cc28a1c5f89421f1ee524e83c955db7"}
 {"path":"cerca-lavoro-uri/addetto-a-alle-vendite-mobili-otto-s-ag-schattdorf/","hash":"1d22e6c3ccedb87fde8d1840349e754d2080f5b347f59e46f38059ddbb7f00cc"}
 {"path":"cerca-lavoro-uri/addetto-addetta-vendite-alimentari-coop-genossenschaft-schattdorf-uri/","hash":"503435c8155d3991dac570e899a7ce77fe379cfd276f6209d1d9e28ca7ffe7d6"}
-{"path":"cerca-lavoro-uri/addetto-alle-vendite-migrolino-bottmingen","hash":"d0f66126f8ed3c3d36354314b02e17ad1e391216381d22a56e029875d7f8b5c6"}
+{"path":"cerca-lavoro-uri/addetto-alle-vendite-migrolino-bottmingen","hash":"65b8e5771758058cd3bcac23c16810a04d7fcf79587278a08aa205e60e50c118"}
 {"path":"cerca-lavoro-uri/advance-practice-nurse-medipersonal-schattdorf-uri/","hash":"ee4dd69882b4f2bd1e0628693a652b5f57a4c6692ec2b5d4274b10a4383187da"}
 {"path":"cerca-lavoro-uri/agent-e-de-service-client-self-service-fluelen-lidl-svizzera-fluelen","hash":"7ad24aa1dd8846c9ffa19085b2a2fbc49254fe913111d43115fae36391c7ec6c"}
 {"path":"cerca-lavoro-uri/aliments-pour-vendeurs-coop-genossenschaft-andermatt-1028291d","hash":"749f8d1527b8d0c9f6d68d7573f0679550eca8ed5317374d5462840d7cdbec0f"}
@@ -166,7 +166,7 @@
 {"path":"cerca-lavoro-uri/allrounder-verkauf-m-w-d-20-40-lidl-svizzera-fluelen-8kz94l","hash":"d43cea19a9c48e4e6affe70298d011a27c2419094b668b1a8349e65f9f147dc3"}
 {"path":"cerca-lavoro-uri/altdorf-ur","hash":"7f064d9820a720b913845327a5d1c5f1ee4f971a56e1d804ba28921138d96382"}
 {"path":"cerca-lavoro-uri/anestesia-medico-principale-e-medicina-di-salvataggio-80-100-m-f-d-kantonsspital-uri-altdorf/","hash":"4e0fb95a06f81e05a1aa8ddca2bbe89f5dd9fbe38deeb6d222f3358da2c76499"}
-{"path":"cerca-lavoro-uri/anlagen-e-apparatebauer-in-con-mag-e-wig-schweisskenntnissen-fachkraft-ch-gmbh-luga-y5nf0u","hash":"74eb1a2be7b65ff3ee5710c3ec1e614e833eb2ba08ecdfa247bae4f8a9b22e9b"}
+{"path":"cerca-lavoro-uri/anlagen-e-apparatebauer-in-con-mag-e-wig-schweisskenntnissen-fachkraft-ch-gmbh-luga-y5nf0u","hash":"080e159fb0bc8aceeec9908aef9348faabe3daf04385108f7f3388530ec35e14"}
 {"path":"cerca-lavoro-uri/anlagen-e-apparatebauer-in-con-mag-e-wig-schweisskenntnissen-sta-personal-ag-altdorf/","hash":"63125171a1adcfe13a9da087e2770b5b58ec8680b9c37e54ca3999065de3cc26"}
 {"path":"cerca-lavoro-uri/anlagen-und-apparatebauer-in-mit-mag-und-wig-schweisskenntnissen-altdorf-uri-fachkraft-ch/","hash":"146fa95cce3800758457f9bac26ad7c1eb0ff68118640f65e8f2d19d73081f38"}
 {"path":"cerca-lavoro-uri/anlagen-und-apparatebauer-in-mit-mag-und-wig-schweisskenntnissen-altdorf-uri-sta-ch/","hash":"be51b699b18062644e7a6d115dd8c71dd710e6f2ec112b67a4b6d5deed4a392c"}
@@ -180,7 +180,7 @@
 {"path":"cerca-lavoro-uri/apprendistato-fachfrau-fachmann-betriebsunterhalt-cfc-m-w-d-kantonsspital-uri-altdorf","hash":"e42480ac58788d977afcec86733d879f53067cab229bbaafd877745411dec70e"}
 {"path":"cerca-lavoro-uri/apprenti-e-detailhandelsfachfrau-mann-efz-a-in-der-filiale-schattdorf-jysk-schattdorf-esp7om/","hash":"2b649b1d3249e133c8c3371a6900f423c3c9ded4606bf3cca80b8e58f86e0e32"}
 {"path":"cerca-lavoro-uri/apprentice-detailhandelsfachfrau-mann-efz-a-in-der-filiale-schattdorf-jysk-schattdorf-esp7om/","hash":"d0780e17cfef9fe9a5d4aec7d6ee75359e10fb24975dc0c135d23b08f26da342"}
-{"path":"cerca-lavoro-uri/apprentissage-horloger-en-production-efz-3-ans-grenchen-2027-eta-sa-manufacture-horlogere-suisse-ticino","hash":"2b890c57a87770dd524e95c093cc2425d7a02f5b54e2f99ce40049b0f0e9ee3d"}
+{"path":"cerca-lavoro-uri/apprentissage-horloger-en-production-efz-3-ans-grenchen-2027-eta-sa-manufacture-horlogere-suisse-ticino","hash":"435df50cdf0c502294b48593152dc4b17626c3c6bfb3d3161cd137447190f9f9"}
 {"path":"cerca-lavoro-uri/aspirant-in-stv-geschaftsfuhrer-in-coop-altdorf-xmtokg/","hash":"b7c5463970821820154a74ca292cbbd22dd9cb85eea919259e9a78c1ca7c5403"}
 {"path":"cerca-lavoro-uri/aspirant-in-stv-geschaftsfuhrer-in-coop-altdorf/","hash":"8df69fab41be781764e939ef4ae15f588905ce9e32b30c1f5a9618bdc692a493"}
 {"path":"cerca-lavoro-uri/aspirant-in-stv-geschaftsfuhrer-in-coop-genossenschaft-altdorf/","hash":"07496b3e0f84e5eecc642c3a30b99056758bc123f2f7d1b52ca52dd80f2da2e1"}
@@ -198,7 +198,7 @@
 {"path":"cerca-lavoro-uri/assistant-manager-fitness-club-m-w-d-activ-fitness-altdorf-z7upty/","hash":"a386f3bff4c9738fc0855096b6843b878329fd08461fb93c85ced30046be1d31"}
 {"path":"cerca-lavoro-uri/assistant-manager-fitness-club-m-w-d-activ-fitness-altdorf/","hash":"9d73e75701c5c937f3b040a822bc2893853a1ad4aa518fdbbae1434b2b0d46fd"}
 {"path":"cerca-lavoro-uri/assistent-shop-manager-60-80-lindt-sprungli-landquart","hash":"e82b436aaa26c66287f480d3df39ca760acd29bc94945c8ffa2d2a82b7839799"}
-{"path":"cerca-lavoro-uri/assistente-dentale-100-stadt-zurich-zurich","hash":"4cf469012fa657dc1e78a148856f896e41d66937018ecd6ac4aa4f7fef3c4e1c"}
+{"path":"cerca-lavoro-uri/assistente-dentale-100-stadt-zurich-zurich","hash":"d731116ee5d259fc95e361b9e22e6f8a7f83ea91b7a4c03961082d7874066252"}
 {"path":"cerca-lavoro-uri/assistente-medico-ginecologia-e-ostetricia-m-f-d-100-kantonsspital-uri-altdorf","hash":"780cf438465e7bc6d2c6494f03e0a0326ce8767a4d43a39b67070e68b540c992"}
 {"path":"cerca-lavoro-uri/assistente-vendita-a-20-nella-filiale-di-schattdorf-jysk-schattdorf","hash":"8494655574df2eee70f079bafa1996771e19867be07f836171545280ca311b10"}
 {"path":"cerca-lavoro-uri/assistenzarztin-assistenzarzt-chirurgie-e-orthopala-m-w-d-100-kantonsspital-uri-altdorf","hash":"898282f8d56ea0140f7c5294e2b87caec735e05e7484105204120d8c07ca7054"}
@@ -397,7 +397,7 @@
 {"path":"cerca-lavoro-uri/costruttore-di-tetto-piatto-100-anker-swiss-ag-anker-swiss-ticino-ag-altdorf-ur-2fdda0dd/","hash":"b63e262e3b4060b62adc73356e7717f58f57924cb7a78d2c8a947ae6092456e6"}
 {"path":"cerca-lavoro-uri/costruttore-stradale-efz-eba-opus-personal-ag-zweigniederlassung-altdorf-ur-uri","hash":"58ac1f86a7c19021071442d40c899726be9e79cea7802532b47718d60c30f2e7"}
 {"path":"cerca-lavoro-uri/costruttore-trice-metallico-a-con-conoscenze-di-saldatura-mag-e-tig-sta-personal-ag-altdorf-uri/","hash":"c563656cd748683f403d569061f7dc4f105104c2df87297183ded8f4cda696fc"}
-{"path":"cerca-lavoro-uri/costruttore-trice-metallico-a-per-la-lavorazione-dell-alluminio-e-il-montaggio-sta-personal-ag-altdorf","hash":"b26c1ea3b46545cc8fe2b97ccd5e5f2b7310194d9c1a73490936e74df7b503e0"}
+{"path":"cerca-lavoro-uri/costruttore-trice-metallico-a-per-la-lavorazione-dell-alluminio-e-il-montaggio-sta-personal-ag-altdorf","hash":"f5c878d0e904129eaa367480c754e42d11d73383c15be47b4f3443bb8cacc7a9"}
 {"path":"cerca-lavoro-uri/costruttore-trice-metallico-a-per-la-lavorazione-dell-alluminio-e-il-montaggio-sta-personal-ag-altdorf-uri","hash":"3df79af19c3ffd148014c25f0b10e82b455b0ab30686410e4360f2c9546b86b7"}
 {"path":"cerca-lavoro-uri/costruttore-trice-stradale-afc-cfp-opus-personal-ag-zweigniederlassung-altdorf-region-ur-uri/","hash":"eed64795aae1c23d3805792c47c887237d4e136c39df9018a31c7105edecd4b6"}
 {"path":"cerca-lavoro-uri/costruzione-di-strade-strabag-ag-erstfeld/","hash":"3cf5f6772f4746bac8896121024a73e69738fc2b1cc1e0c17c3ee46028413e59"}
@@ -416,7 +416,7 @@
 {"path":"cerca-lavoro-uri/dachdecker-100-anker-swiss-ticino-ag-fluelen-f0800fff/","hash":"354434d40f7b21b1a66e241eed337e7f9a66892a798b6c7a2c55512a82b0cab3"}
 {"path":"cerca-lavoro-uri/data-center-technician-uri-vor-ort-reboot-monkey-uri","hash":"0953b94cf46e43f58fe3f06f7710f1cde3bc49732f39c3822aae15969feb0419"}
 {"path":"cerca-lavoro-uri/departure-r-filialleiter-in-80-schattdorf-jysk-schattdorf/","hash":"8291a01c5543415424115316fe6d642ea8c8a55d9f6b3786929c36268bccce9a"}
-{"path":"cerca-lavoro-uri/detailhandelfachfrau-mann-assistent-in-coop-basel-qluqpu","hash":"0b7aef921aaa8762b4f49d4c159d651bcef855de298a6876fa2cd782d698e993"}
+{"path":"cerca-lavoro-uri/detailhandelfachfrau-mann-assistent-in-coop-basel-qluqpu","hash":"fe4cc66cf622f75dfcb657c31f3d7156c65f610651cfb8f16ef09d5955b96a6e"}
 {"path":"cerca-lavoro-uri/detailhandelsfachfrau-mann-cfc-gestalten-von-einkaufserlebnissen-fust-oberburen-c6qr1n/","hash":"ed858f5e9088e5f55d58b962f23810412f54b634faea891e0cd387f7c9a5360f"}
 {"path":"cerca-lavoro-uri/detailhandelsfachfrau-mann-cfc-gestalten-von-einkaufserlebnissen-fust-schattdorf/","hash":"dc7c124fda9979e3247d80e2dcd82a9058824ef229f171873abbeb176d69089f"}
 {"path":"cerca-lavoro-uri/detailhandelsfachfrau-mann-efz-gestalten-von-einkaufserlebnissen-coop-basel-34mk8n","hash":"23b8e8486a0aedf7912c1e69dabfc453d3e912c7bf4b741df52f2cf2bce38a79"}
@@ -458,7 +458,7 @@
 {"path":"cerca-lavoro-uri/electrical-installer-mit-projektverantwortung-und-kundenberatung-sta-personal-ag-altdorf-uri/","hash":"32a34eef64ad94028c9976d3b75c1a2d6cea95e2738e164e4ba5cdefe3249b64"}
 {"path":"cerca-lavoro-uri/electrical-installer-with-leadership-responsibility-sta-personal-ag-altdorf-uri/","hash":"4fdb61d8307c104d6c56ef44ef384eae799b1603d347f3191e7415a1c5b7a54b"}
 {"path":"cerca-lavoro-uri/electrical-installer-with-management-responsibility-fachkraft-ch-gmbh-altdorf-uri/","hash":"ab2876e5d1bca61e4d46315d02d02bf4d4362f41ecce129b14c68c918a5e8444"}
-{"path":"cerca-lavoro-uri/electrician-for-permanent-employment-between-mountains-and-lake-fachkraft-ch-gmbh-altdorf","hash":"dd8bc30d198c62ca08fcccc0ece437f098f568ee6ff239d1457478c5cffecdd6"}
+{"path":"cerca-lavoro-uri/electrician-for-permanent-employment-between-mountains-and-lake-fachkraft-ch-gmbh-altdorf","hash":"e26442b26bc27c553f95ab6dfd1e007ca787829617e1b7bbb22e408f1f9994d3"}
 {"path":"cerca-lavoro-uri/elektroinstallateur-in-8211-teamleiter-in-mit-breiter-fuhrungsverantwortung-altdorf-uri/","hash":"6a0462d91e1fc32d238fce30d19547e6af756b2ce529f8d1874514431704038d"}
 {"path":"cerca-lavoro-uri/elektroinstallateur-in-fur-festanstellung-zwischen-bergen-und-see-altdorf-uri-fachkraft-ch/","hash":"91ba85ea7982c8ea087debc66f02f01e5edb23a314928b83bc4f61a56f4b639a"}
 {"path":"cerca-lavoro-uri/elektroinstallateur-in-fur-festanstellung-zwischen-bergen-und-see-altdorf-uri-sta-ch/","hash":"d565a6bd6cf73a2a52c7685d4935af23d2ca9844319a77c2ceea94a2f919a675"}
@@ -475,7 +475,7 @@
 {"path":"cerca-lavoro-uri/elettricista-con-afc-al-100-equans-altdorf/","hash":"d393d4e76436d2be05a3a29cea43e051b9c13f69ad41b3a73af31ab696913a5f"}
 {"path":"cerca-lavoro-uri/elettricista-di-montaggio-con-prospettive-di-ulteriore-sviluppo-sta-personal-ag-altdorf-uri/","hash":"d56c577545196357bafeba8fa7225ec2fb4f2e56f3736be7562c5e54bd3c5864"}
 {"path":"cerca-lavoro-uri/elettricista-per-impiego-permanente-tra-montagne-e-lago-fachkraft-ch-gmbh-altdorf-uri/","hash":"7323f78f59071166df1fc3a9c1426f47bab1c91376e95b728f21fa6bbc578f39"}
-{"path":"cerca-lavoro-uri/elettricista-per-un-impiego-a-tempo-indeterminato-tra-montagne-e-lago-sta-personal-ag-altdorf","hash":"0e0caad13ab300d39e7b9c819cbbf6b3cea47c32ed59db7851961712fb81ccdd"}
+{"path":"cerca-lavoro-uri/elettricista-per-un-impiego-a-tempo-indeterminato-tra-montagne-e-lago-sta-personal-ag-altdorf","hash":"267946590fffac786cb374e284a7858377a02099a8a895c7f2e785764cf8d0d3"}
 {"path":"cerca-lavoro-uri/elettricista-per-un-impiego-a-tempo-indeterminato-tra-montagne-e-lago-sta-personal-ag-altdorf-uri/","hash":"792cee8cac5fb27af23740d3290f02e4bf83c7a54ab55a8288a505fe759ff361"}
 {"path":"cerca-lavoro-uri/emploi-temps-partiel-uri","hash":"a5c6c34452e54a83d55b9ee2ad0fc33d50cece0dc35d56e9a923499b8ea3652e"}
 {"path":"cerca-lavoro-uri/employe-de-nettoyage-dans-special-cleaning-f-m-d-a-100-kantonsspital-uri-altdorf/","hash":"337e95cfc51c137f0ecd597adafd2310772d4e94a82114bcb973a43b14b6408f"}
@@ -659,7 +659,7 @@
 {"path":"cerca-lavoro-uri/installatore-elettrico-con-responsabilita-gestionali-sta-personal-ag-altdorf-uri/","hash":"38cb3fd8ed6e864ba3efc492f87cd409aa1bb3afa1b78e99c75bf05f675654e4"}
 {"path":"cerca-lavoro-uri/installatore-elettrico-per-un-impiego-permanente-tra-montagne-e-lago-sta-personal-ag-altdorf-uri/","hash":"5a4f3587a38611569309c045d28e1979a50aec9b62bd0e939a1beefbed8ef591"}
 {"path":"cerca-lavoro-uri/installatore-installatrice-di-impianti-di-riscaldamento-afc-cfp-m-f-opus-personal-ag-zweigniederlassung-altdorf-ur-uri","hash":"76dcc86fcaea1397f5470a9c64eb404f337052c30c0ad939b3271b5e7e7465db"}
-{"path":"cerca-lavoro-uri/installatore-installatrice-di-impianti-sanitari-con-interventi-di-assistenza-e-montaggio-sta-personal-ag-altdorf","hash":"78884d664033e8cf0978f1eee74b258c33ef93a620d6aacb209c13269ccedc37"}
+{"path":"cerca-lavoro-uri/installatore-installatrice-di-impianti-sanitari-con-interventi-di-assistenza-e-montaggio-sta-personal-ag-altdorf","hash":"6f901b95e29c6e103a4ba28e9ebeea08e104f6100a7519e62af185416064dbde"}
 {"path":"cerca-lavoro-uri/installatore-sanitario-afc-cfp-m-f-opus-personal-ag-zweigniederlassung-altdorf-region-ur-uri/","hash":"bece4d2dc159a3cec42a51e540e28046ba044338f563953fd41f270bc2a1afca"}
 {"path":"cerca-lavoro-uri/installatore-sanitario-efz-eba-m-f-opus-personal-ag-zweigniederlassung-altdorf-ur-uri","hash":"bb1a1d1dac7f8d8c61942ac8ea5a7190b3b356664cf81f80c7e1c3efb695cd66"}
 {"path":"cerca-lavoro-uri/installatore-trice-elettrico-a-in-con-fuhrungsverantwortung-fachkraft-ch-gmbh-altdorf/","hash":"2caf538a613d4ad183168fc0556ad2818783353655bb03e22ab62acb975d6979"}
@@ -1048,7 +1048,7 @@
 {"path":"cerca-lavoro-uri/responsabile-della-costruzione-in-costruzione-stradale-strabag-ag-erstfeld/","hash":"e069fb93d926c34c1d07fff6f2965846b7fde1a90512cadc04fced675262421d"}
 {"path":"cerca-lavoro-uri/responsabile-di-progetto-ingegneria-civile-strabag-ag-erstfeld/","hash":"23b340bc9183e15ae7d30659da78226c7e10cf517c2702d8a01fcf29e4fdf70e"}
 {"path":"cerca-lavoro-uri/responsabile-ict-80-100-m-w-d-kantonsspital-uri-altdorf","hash":"29773c0175e674102f9b461102edd1c60482803819972ab3bcb4e2c411d3e18f"}
-{"path":"cerca-lavoro-uri/retail-specialist-assistant-coop-basel-qluqpu","hash":"42d3d8e0ea826a9d9cb4c298f575a9829d08a83eea0a1d58c7464851b1d9fe3b"}
+{"path":"cerca-lavoro-uri/retail-specialist-assistant-coop-basel-qluqpu","hash":"729a7f4878420c4ad06420c9f93e42078c54deac9e246f8ac582a927b96bb288"}
 {"path":"cerca-lavoro-uri/reti-company-electrician-80-100-f-m-d-ruag-ag-altdorf","hash":"580e75309a547ad7a9efe992fc91d443ed3937f80ab4e5a59051def42aced9ad"}
 {"path":"cerca-lavoro-uri/roofer-efz-chrampfcheibe-dommen-nadig-ag-uri","hash":"f4103edf4a7e8931e3901697cbb1515bdfdcb6ab60d40b2c653025479f874976"}
 {"path":"cerca-lavoro-uri/sachbearbeiter-in-debitoren-kreditoren-strabag-erstfeld/","hash":"4e306081a25a929591b6da0ab510b6f55b3c24af3e3e586755c9c87d494ffecb"}
@@ -1799,7 +1799,7 @@
 {"path":"cerca-lavoro-uri/technische-r-gruppenleiter-in-ingegneria-civile-strabag-ag-erstfeld/","hash":"eff0260d63b84f75a312a35da7939a2094de4a2f39007f4ebe2da4d5cda63bbe"}
 {"path":"cerca-lavoro-uri/technische-r-gruppenleiter-in-ingenieurbau-strabag-erstfeld/","hash":"31775abb684f59ff96a50c778099950f526e9e290ea94c0496164d13b5d91255"}
 {"path":"cerca-lavoro-uri/tecnico-data-center-uri-on-site-reboot-monkey-uri","hash":"2a4f74826f88261818a03883f608e1a3c4c01e90e5c16307c032a4c8d265cfd6"}
-{"path":"cerca-lavoro-uri/tecnico-data-center-uri-presenza-in-sede-reboot-monkey-uri","hash":"1cfb52c409266ac32c9f6307413d0c226b6b4a1d14b95e57fc434dced1601e71"}
+{"path":"cerca-lavoro-uri/tecnico-data-center-uri-presenza-in-sede-reboot-monkey-uri","hash":"937d407adc4a41e51ca409025c8ebc6184e56477977b56d266415b8708d2ea00"}
 {"path":"cerca-lavoro-uri/tecnico-del-riscaldamento-efz-eba-m-f-opus-personal-ag-zweigniederlassung-altdorf-ur-uri","hash":"dc6f96da5a41f241b08ccc845ab656a0074cc6ff8325791a1310510ef81d5679"}
 {"path":"cerca-lavoro-uri/tecnico-del-servizio-refrigerazione-tecnico-dei-sistemi-di-refrigerazione-equans-switzerland-frauenfeld","hash":"595097ddf0ab927b6b5e371963aadd1c179aa418cab17166cba90fb7f296cb03"}
 {"path":"cerca-lavoro-uri/tecnico-plc-m-f-80-100-yellowshark-ag-altdorf-ur-ur/","hash":"6672f6a15238b7f9e9c9af525174c8a64e0d03b9073f87e9d39696693156bb1e"}
@@ -3646,11 +3646,11 @@
 {"path":"cerca-lavoro-uri/carpenter-efz-chrampfcheibe-dommen-nadig-ag-uri-1d656384/","hash":"c753be0ba9bee6a3e52c61140b3c010a3d1c649f6a926cd689235ea20aee6597"}
 {"path":"cerca-lavoro-uri/carpenter-efz-chrampfcheibe-dommen-nadig-ag-uri-60b7ea13/","hash":"99daf30b4681f7faaaaf1d3498c210ff9b2961cb2576ffd0b76a0abba0af6e7d"}
 {"path":"cerca-lavoro-uri/charpentier-iere-cfc-chrampfcheibe-dommen-nadig-ag-uri-a0867675/","hash":"5f1cfd92bcc058f939a9ef0df2f10b1dfe36d143d1f45b8ac54d8a462472c072"}
-{"path":"cerca-lavoro-uri/data-center-techniker-uri-vor-ort-reboot-monkey-uri/","hash":"b94942b2f242b3161e0c97b3f2f846eef682a925376899eb1c08d06b65a6db3a"}
+{"path":"cerca-lavoro-uri/data-center-techniker-uri-vor-ort-reboot-monkey-uri/","hash":"5589c0b04a0476369fcb795833a80ae137771bad6b98340ac68799e0c1e3ac22"}
 {"path":"cerca-lavoro-uri/direction-a-group-andermatt-svizzera/","hash":"a57f44e0289086d110b989576a3b420a610100f6e70839ee8dde2cbc03adb0b2"}
 {"path":"cerca-lavoro-uri/lernende-detailhandelsfachfrau-mann-efz-a-in-der-filiale-schattdorf-jysk-schattdorf-qrsmyr/","hash":"bf36694dc233091a718aa5574142424c4a1b4349ff15db5c9ac20f91705891fe"}
 {"path":"cerca-lavoro-uri/roofing-100-anker-swiss-ticino-ag-erstfeld-2d7d220d/","hash":"d324824594b33d693a9d1324fa116b7523f1163cdd8a98bef1f45c1b99b53c89"}
-{"path":"cerca-lavoro-uri/technicien-data-center-uri-presentiel-reboot-monkey-uri/","hash":"c417dd0f28015b012e902ee745cc770e5b61dccfab984d68bce1243669c40ecf"}
+{"path":"cerca-lavoro-uri/technicien-data-center-uri-presentiel-reboot-monkey-uri/","hash":"bce819ab0af1c1724554b6e178a006e7bc8a52df7fe8676430343ba2932c90a0"}
 {"path":"cerca-lavoro-uri/toiture-100-anker-swiss-ticino-ag-erstfeld-2d7d220d/","hash":"6f310d800189317b02698023d8c3e7d344d8bb1dd0e9745e991f6c2ee9d7818d"}
 {"type":"kind","kind":"related-search-cluster","templateVersion":"related-search-cluster@1","sourceVersion":"input@1","state":"live"}
 {"path":"cerca-lavoro-uri/ricerca-addetto-a-alla-cassa-60-manor-ag/","hash":"38bc41e8dd8bcfa43703e2960086b5e907ebc02c391386133a4024d86dfd94c2"}
@@ -3718,7 +3718,7 @@
 {"path":"cerca-lavoro-uri/ricerca-operatrice-operatore-di-sala-operatoria-kantonsspital-graubunden/","hash":"9cc1616b4200b696e176793ba3a2c2383f492a1107bc6debf5c8932c28d4f949"}
 {"path":"cerca-lavoro-uri/ricerca-operazioni-uri/","hash":"9e3856c77488f0d384ddf373a48fd3749b6d2b9542d35a557e151b05cd269c84"}
 {"path":"cerca-lavoro-uri/ricerca-personale-uri/","hash":"1d81596a5286ca1865c8cded46ffa22700eedec46d79d3ea83007621d87c0287"}
-{"path":"cerca-lavoro-uri/ricerca-professione-bellinzona/","hash":"50a1bc58d69e86668b233528e8a267936f0da75d2c9b077b7245c898befe9bbf"}
+{"path":"cerca-lavoro-uri/ricerca-professione-bellinzona/","hash":"46051a4e97c2a44e358370026ffed9afd5c6f77216e00a76ad0dc32c68ba5c81"}
 {"path":"cerca-lavoro-uri/ricerca-psicologo-scolastico/","hash":"8e456936a4f7a2b74e31bf5a3d25cd27ae1262322fadbd7c947e9f84bacc8cc9"}
 {"path":"cerca-lavoro-uri/ricerca-responsabile-infrastrutture-80-zurich/","hash":"15bcb8d088e45d0ea4f3b41b727bae804622d4c91e2cf226c61916f99a324092"}
 {"path":"cerca-lavoro-uri/ricerca-responsabile-infrastrutture-80/","hash":"9542a402bdd03a79353d970f4090917d499ae727c49ccdff1b929c647593d1d5"}
@@ -3755,4 +3755,4 @@
 {"path":"cerca-lavoro-uri/ricerca-zimmermann-zimmerin-cfc-chrampfcheibe-dommen-nadig-ag/","hash":"5e87b0c8db9cb07b2d1dfb4d346e5c92cef04b979a7f54e5f3c9e5136311094c"}
 {"type":"kind","kind":"cf-hot-404-bridge","templateVersion":"cf-hot-404-bridge@1","sourceVersion":"input@1","state":"live"}
 {"path":"cerca-lavoro-uri/vendeur-a-20-samedi-dans-la-succursale-de-schattdorf-jysk-schattdorf/","hash":"7380565de04d18ed60520b8d7d3e68c8eeab8404d0c49a36120d61c4120b682c"}
-{"type":"footer","counts":{"total":3750,"byKind":{"active-job":137,"expired-soft-landing":3492,"legacy-slug-bridge":0,"previous-slugs-full-content":9,"cross-locale-reconciliation":11,"related-search-cluster":100,"related-search-sitemap":0,"cf-hot-404-bridge":1}},"jobsSeoEmitterFingerprint":{"active-job":"e786ff00df6dbd28618ede7705c4d377d430c1bfada5eb5174fc5f944941080b","cross-locale-reconciliation":"98e3b5b17ea90cd843bca8a7b2e637cd3fa87f937068b35031521896e4a706b6","expired-soft-landing":"d9480f8dccce946a7a485139c356a33adde29267c7569b56df25c47bf63e1190","legacy-slug-bridge":"0df424449f5a94ad2438becc7f751ee81480205bc20a7d9b6d82931ba1bd0ec2","previous-slugs-full-content":"959d2b526a2fbf267479cadf61e778066e2af47bcff38e092da5ce687163ba52"},"renderFingerprint":{"active-job":"e786ff00df6dbd28618ede7705c4d377d430c1bfada5eb5174fc5f944941080b","expired-soft-landing":"d9480f8dccce946a7a485139c356a33adde29267c7569b56df25c47bf63e1190","legacy-slug-bridge":"0df424449f5a94ad2438becc7f751ee81480205bc20a7d9b6d82931ba1bd0ec2","previous-slugs-full-content":"959d2b526a2fbf267479cadf61e778066e2af47bcff38e092da5ce687163ba52","cross-locale-reconciliation":"98e3b5b17ea90cd843bca8a7b2e637cd3fa87f937068b35031521896e4a706b6","related-search-cluster":"35cbd4fa0f1500c586276fa34705ec88545e25a9f548b7fb25ba6800eb0525a1","related-search-sitemap":"2048699217c2a496e50c750fa36312deaf8ec8feb14d376293017b64e45316bc","cf-hot-404-bridge":"910fd264b2e1578c5e50f687abfbf6714dc7cba242649ed610e39edf5c28df89"}}
+{"type":"footer","counts":{"total":3750,"byKind":{"active-job":137,"expired-soft-landing":3492,"legacy-slug-bridge":0,"previous-slugs-full-content":9,"cross-locale-reconciliation":11,"related-search-cluster":100,"related-search-sitemap":0,"cf-hot-404-bridge":1}},"jobsSeoEmitterFingerprint":{"active-job":"e786ff00df6dbd28618ede7705c4d377d430c1bfada5eb5174fc5f944941080b","cross-locale-reconciliation":"98e3b5b17ea90cd843bca8a7b2e637cd3fa87f937068b35031521896e4a706b6","expired-soft-landing":"d9480f8dccce946a7a485139c356a33adde29267c7569b56df25c47bf63e1190","legacy-slug-bridge":"0df424449f5a94ad2438becc7f751ee81480205bc20a7d9b6d82931ba1bd0ec2","previous-slugs-full-content":"959d2b526a2fbf267479cadf61e778066e2af47bcff38e092da5ce687163ba52"},"renderFingerprint":{"active-job":"e786ff00df6dbd28618ede7705c4d377d430c1bfada5eb5174fc5f944941080b","expired-soft-landing":"d9480f8dccce946a7a485139c356a33adde29267c7569b56df25c47bf63e1190","legacy-slug-bridge":"0df424449f5a94ad2438becc7f751ee81480205bc20a7d9b6d82931ba1bd0ec2","previous-slugs-full-content":"959d2b526a2fbf267479cadf61e778066e2af47bcff38e092da5ce687163ba52","cross-locale-reconciliation":"98e3b5b17ea90cd843bca8a7b2e637cd3fa87f937068b35031521896e4a706b6","related-search-cluster":"7b9b23ff53fb3666a3b763cbee4ceed64dd14535051f7b3d40abd3c847b54180","related-search-sitemap":"cfd4b14cc5cbfcc5a9f9e220230a298a5ed14879f6fdd13fadc8b0af9075f08a","cf-hot-404-bridge":"8775521a185f0b375d4524186680075e2ae64fae72df603950367a72c4afa59c"}}
